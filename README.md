@@ -1,0 +1,5 @@
+# FSP Hannover Clinical Studio — PWA startup fix
+
+Upload all files in this folder to the **same repository root**, replacing index.html, sw.js and manifest.webmanifest. Do not upload only the ZIP. Keep the same GitHub Pages address to preserve browser storage. The two versioned JavaScript files are required. In Settings > Pages, use main / (root). Once deployment completes, open the site in Chrome while online, reload, and confirm the home screen opens before reinstalling if necessary. Do not clear site data if you need your existing local progress. Export a backup before deleting any app or resetting data.
+
+This update splits the original large HTML into classic external scripts without changing their execution order or study content. A versioned service worker caches the required release files and serves the already downloaded version immediately. Offline use requires a completed first online load/cache installation. Remote functions still require internet. Local study data is not synchronized across devices.
